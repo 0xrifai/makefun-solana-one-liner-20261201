@@ -8,13 +8,13 @@ An entry for [The Solana One-Liner Open](https://make.fun/bounty/u-hamsyh-the-so
 
 ## The line
 
-> Solana is one shared ledger where a game move, a ticket sale, and a payment all settle in the same half-second — no queues, no waiting room.
+> Solana keeps its own time, writing a new page of its ledger every 400 milliseconds — so nothing you do on it ever waits for the next page.
 
-The pitch names something real the network does well: one shared ledger settling very different actions together, in about half a second. A game move, a ticket sale and a payment are three things a reader already understands, and putting all three in the same half-second is the surprise — most networks make at least one of them wait in line. It says nothing about a coin, a price or a return: the subject is the network itself, and what it lets ordinary things do.
+The pitch names something real the network does well: Solana keeps its own time. Its blocks arrive roughly every 400 milliseconds because the network stamps time into the ledger itself, so an action never waits for the next block the way it does on slower chains. "A new page every 400 milliseconds" is a concrete, slightly surprising fact a reader can picture — a ledger that writes itself that fast — and it says nothing about a coin, a price or a return: the subject is the network itself, and what it lets ordinary things do.
 
 ## Why this angle
 
-Most pitches for Solana reach for the same image — money moving faster than a text message. This line deliberately avoids that crowded setup and instead shows the network doing three unrelated jobs at once, which is the thing only a general-purpose, parallel network can claim. "No queues, no waiting room" is the rhythm a reader can repeat to a friend.
+Most pitches for Solana reach for the same image — money moving faster than a text message. This line deliberately avoids that crowded setup and instead leads with the network's clock: a ledger that keeps its own time. "Nothing you do ever waits for the next page" is the rhythm a reader can repeat to a friend, and the benefit — never waiting — is the same one the money lines chase, reached by a road nobody else took.
 
 ## How it works
 
